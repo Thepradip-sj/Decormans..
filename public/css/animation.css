@@ -1,0 +1,66 @@
+/* ===== Hero entrance (plays on page load, no JS needed) ===== */
+@keyframes anim-up { from { opacity: 0; transform: translateY(32px); } to { opacity: 1; transform: none; } }
+
+.hero-content-main > *,
+.about-hero-content-main > * { animation: anim-up .9s cubic-bezier(.22,.61,.36,1) both; }
+.hero-content-main > :nth-child(1),
+.about-hero-content-main > :nth-child(1) { animation-delay: .15s; }
+.hero-content-main > :nth-child(2),
+.about-hero-content-main > :nth-child(2) { animation-delay: .35s; }
+.hero-content-main > :nth-child(3),
+.about-hero-content-main > :nth-child(3) { animation-delay: .55s; }
+.hero-content-main > :nth-child(4),
+.about-hero-content-main > :nth-child(4) { animation-delay: .75s; }
+
+/* Inner-page hero (About, Services, Projects, Contact) */
+.about-hero-content-main > * { animation: anim-up .9s cubic-bezier(.22,.61,.36,1) both; }
+.about-hero-content-main > :nth-child(1) { animation-delay: .15s; }
+.about-hero-content-main > :nth-child(2) { animation-delay: .35s; }
+.about-hero-content-main > :nth-child(3) { animation-delay: .55s; }
+
+/* ===== Scroll reveal (classes are added by animations.js) ===== */
+.anim-ready .reveal {
+  opacity: 0;
+  transition: opacity .8s ease, transform .8s cubic-bezier(.22,.61,.36,1);
+  transition-delay: var(--d, 0s);
+  will-change: opacity, transform;
+}
+.anim-ready .reveal-up    { transform: translateY(40px); }
+.anim-ready .reveal-left  { transform: translateX(-50px); }
+.anim-ready .reveal-right { transform: translateX(50px); }
+.anim-ready .reveal-zoom  { transform: scale(.92); }
+.anim-ready .reveal.is-visible { opacity: 1; transform: none; }
+
+/* ===== Hover effects ===== */
+.btn { transition: transform .25s ease, box-shadow .25s ease; }
+.btn:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(0,0,0,.18); }
+
+.designs__card { overflow: hidden; }
+.designs__card img { transition: transform .7s ease; }
+.designs__card:hover img { transform: scale(1.06); }
+
+.service-v2-card, .project-wrap { overflow: hidden; }
+.service-v2-card img, .project-wrap img { transition: transform .7s ease; }
+.service-v2-card:hover img, .project-wrap:hover img { transform: scale(1.06); }
+
+.studio__image { transition: transform .8s ease; }
+.studio:hover .studio__image { transform: scale(1.03); }
+
+.about-image-wrap { overflow: hidden; }
+.about-image-wrap img { transition: transform .8s ease; }
+.about-image-wrap:hover img { transform: scale(1.04); }
+
+.stats__item { transition: transform .3s ease; }
+.stats__item:hover { transform: translateY(-6px); }
+.stats__icon img { animation: anim-float 4s ease-in-out infinite; }
+@keyframes anim-float { 50% { transform: translateY(-6px); } }
+
+/* Service and project cards lift on hover */
+.service-v2-card, .project-wrap { transition: transform .35s ease, box-shadow .35s ease; }
+.service-v2-card:hover, .project-wrap:hover { transform: translateY(-8px); box-shadow: 0 16px 34px rgba(0,0,0,.14); }
+
+/* ===== Respect "reduce motion" settings ===== */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .anim-ready .reveal { opacity: 1 !important; transform: none !important; }
+}

@@ -11,6 +11,9 @@
 .about-hero-content-main > :nth-child(3) { animation-delay: .55s; }
 .hero-content-main > :nth-child(4),
 .about-hero-content-main > :nth-child(4) { animation-delay: .75s; }
+.why-image-wrap { overflow: hidden; }
+.why-image-wrap img { transition: transform .8s ease; }
+.why-image-wrap:hover img { transform: scale(1.04); }
 
 /* Inner-page hero (About, Services, Projects, Contact) */
 .about-hero-content-main > * { animation: anim-up .9s cubic-bezier(.22,.61,.36,1) both; }

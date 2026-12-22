@@ -10,8 +10,8 @@
     ['.enquiry__box h4, .enquiry__box h2',  'reveal-up',    0.1],
     ['.enquiry__field, .enquiry__full',     'reveal-up',    0.08],
     ['.work__slider',                       'reveal-up',    0],
-    ['.why img',                            'reveal-zoom',  0],
-    ['.why-chose-content-wrap > *',         'reveal-up',    0.1],
+    ['.why-content > *',                    'reveal-right',  0.1],
+    ['.why-image-wrap',                     'reveal-left', 0],
     ['.designs__card',                      'reveal-up',    0.15],
     // About (also used on the home page)
     ['.about-content > *',                  'reveal-left',  0.12],

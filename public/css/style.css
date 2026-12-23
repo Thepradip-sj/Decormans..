@@ -1400,15 +1400,20 @@ textarea.enquiry__field {
     width: 76px;
   }
    .hero {
-    min-height: calc(100vh - 120px);
-    min-height: calc(100svh - 120px);
+    min-height: calc(100vh - 110px) !important;
+    min-height: calc(100svh - 110px) !important;
   }
-  .hero-content-main { padding: 104px 0 40px; }
-  .hero h1 { margin-bottom: 12px; }
-  .hero p  { margin-bottom: 18px; }
+
+  /* tighter spacing inside the hero */
+  .hero-content-main { padding: 100px 0 30px !important; }
+  .hero h3 { margin-bottom: 4px; }
+  .hero h1 { font-size: 40px; margin-bottom: 10px !important; }
+  .hero p  { font-size: 15px; line-height: 1.55; margin: 0 auto 18px !important; }
+  .hero .btn-group { gap: 10px; }
+  .hero .btn { padding: 15px 22px; }
 
   /* removes the blank strip between the hero and the red form */
-  .enquiry__box { margin-top: 0; }
+  .enquiry__box { margin-top: 0 !important; }
   .enquiry__form {
     grid-template-columns: 1fr;
     gap: 16px;

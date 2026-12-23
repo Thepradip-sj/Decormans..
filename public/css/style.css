@@ -1442,6 +1442,10 @@ textarea.enquiry__field {
   /* removes the blank strip between the hero and the red form */
   .enquiry__field { font-size: 16px; }
   select.enquiry__field { padding-right: 40px; }
+  .enquiry__form .enquiry__full { margin-top: 0; }
+
+  /* keep a little room above the Submit button only */
+  .enquiry__form div.enquiry__full { margin-top: 8px; }
   .enquiry__box { margin-top: 0 !important; }
   .enquiry__form {
     grid-template-columns: 1fr;

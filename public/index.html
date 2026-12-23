@@ -57,19 +57,32 @@
         <div class="enquiry__box">
           <h4>Let’s get you started With</h4>
           <h2 class="white-text">Decormans?</h2>
-         <form class="enquiry__form" id="enquiryForm" action="#" method="post">
+        <form class="enquiry__form" id="enquiryForm" action="#" method="post">
   <!-- Spam trap: keep hidden -->
   <input type="text" name="website" tabindex="-1" autocomplete="off" style="display:none">
-  <input class="enquiry__field" type="text"  name="name" id="name" placeholder="Name*" aria-label="Name" required>
-  <input class="enquiry__field" type="email" name="email" id="email" placeholder="Email*" aria-label="Email" required>
-  <input class="enquiry__field" type="tel" name="phone" id="phone" placeholder="Contact No*" aria-label="Contact number" required>
-  <select class="enquiry__field" name="city" id="city" aria-label="City">
+
+  <input class="enquiry__field" type="text"  name="name"  id="name"  placeholder="Full name*" aria-label="Full name" required>
+  <input class="enquiry__field" type="email" name="email" id="email" placeholder="Email address*" aria-label="Email address" required>
+  <input class="enquiry__field" type="tel"   name="phone" id="phone" placeholder="Contact number*" aria-label="Contact number" required>
+
+  <select class="enquiry__field" name="city" id="city" aria-label="City / Location">
     <option>Kolkata</option>
     <option>Howrah</option>
     <option>Salt Lake</option>
     <option>Other</option>
   </select>
-  <textarea class="enquiry__field enquiry__full" name="message" id="message" placeholder="Message" aria-label="Message"></textarea>
+
+  <select class="enquiry__field enquiry__full" name="service" id="service" aria-label="Service of interest">
+    <option>Residential Interior Design</option>
+    <option>False Ceiling &amp; Lighting</option>
+    <option>Modular Kitchen Design</option>
+    <option>Custom Wardrobe &amp; Storage</option>
+    <option>Wall Design &amp; Surface Finishes</option>
+    <option>Flooring &amp; Material Solutions</option>
+  </select>
+
+  <textarea class="enquiry__field enquiry__full" name="details" id="details" placeholder="Project details: property type, area, timeline" aria-label="Project details"></textarea>
+
   <div class="enquiry__full">
     <button type="submit" class="btn button-style-two text-uppercase">Submit Now</button>
     <p id="formStatus" role="status" style="color:#fff; margin-top:12px;"></p>

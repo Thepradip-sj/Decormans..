@@ -1334,14 +1334,8 @@ textarea.enquiry__field {
   .footer__col{
     padding: 0;
   }
-  .hero-content-main{
-    background-size: contain;
-    padding: 200px 0px 183px 0;
-
-  }
-  .hero{
-    min-height: auto;
-  }
+ .hero { min-height: 0; }
+  .hero-content-main { padding: 120px 0 56px; }
   .btn{
         padding: 18px 22x;
         font-size: 16px;
@@ -1405,12 +1399,16 @@ textarea.enquiry__field {
   .header__logo img {
     width: 76px;
   }
-  .enquiry__box {
-    border-width: 8px;
-    padding: 30px 15px 38px 15px;
-    border: 0;
-    margin-top: 60px;
+   .hero {
+    min-height: calc(100vh - 120px);
+    min-height: calc(100svh - 120px);
   }
+  .hero-content-main { padding: 104px 0 40px; }
+  .hero h1 { margin-bottom: 12px; }
+  .hero p  { margin-bottom: 18px; }
+
+  /* removes the blank strip between the hero and the red form */
+  .enquiry__box { margin-top: 0; }
   .enquiry__form {
     grid-template-columns: 1fr;
     gap: 16px;

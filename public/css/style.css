@@ -269,6 +269,20 @@ textarea:focus-visible {
 }
 
 /* form */
+select.enquiry__field {
+  padding-right: 46px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* message box: proper height, readable line spacing */
+textarea.enquiry__field {
+  height: 110px;
+  min-height: 110px;
+  padding-top: 18px;
+  line-height: 1.4;
+}
 .enquiry {
   position: relative;
   z-index: 10;
@@ -1426,6 +1440,8 @@ textarea.enquiry__field {
   .hero .btn { padding: 15px 22px; }
 
   /* removes the blank strip between the hero and the red form */
+  .enquiry__field { font-size: 16px; }
+  select.enquiry__field { padding-right: 40px; }
   .enquiry__box { margin-top: 0 !important; }
   .enquiry__form {
     grid-template-columns: 1fr;
